@@ -10,14 +10,14 @@ Next check this common scenarios
 * Controller callbacks with `Event` argument => use `EventInteface` like:  
   - `public function beforeFilter(EventInterface $event)` 
   - `public function afterFilter(EventInterface $event)`
-* `$this->viewVars` not accessible 
-   - in a Controller use `$included = (array)$this->viewBuilder()->getVar('included');`
+* `$this->viewVars` is not accessible anymore 
+   - in a Controller use `$included = $this->viewBuilder()->getVar('included');`
    - in a Helper use `$included = $this->getView()->getVars('included');`
 * check visibility `const` class attributes  => e.g. use  `public const`
 * check method argument types and return types => use type casting!
 * `$this->log($e, 'warning');` where `$e` is an Exception replaced with `$this->log($e->getMessage(), 'warning');`
 * from `$this->set('_serialize', ['result'])` to `$this->viewBuilder()->setOption('serialize', ['result'])`
-* Twig extensions
+* Twig extensions classes
   - extension class `MyTwigExtension extends AbstractExtension`
   - change from `\Twig_SimpleFilter` to `TwigFilter`
   - change from `\Twig_SimpleFunction` to `TwigFunction` 
