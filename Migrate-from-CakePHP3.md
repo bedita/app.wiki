@@ -30,3 +30,5 @@ Next check this common scenarios
   - from `{{ Html.script('script.js')|raw }}` to `{{ Html.script('script')|raw }}` 
   - from `{{ Html.css('style.css')|raw }}` to `{{ Html.css('style')|raw }}`
 * `if` in `for` loop is deprecated - `{% for name in data if name != 'some' %}` use `if` inside loop
+* use `{{ element('###', {}) }}` instead of `{% element '###' {} %}` 
+
