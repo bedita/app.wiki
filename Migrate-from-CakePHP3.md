@@ -2,6 +2,7 @@
 First follow https://book.cakephp.org/4/en/appendices/4-0-upgrade-guide.html with these caveats
 * avoid the `Update CakePHP Dependency` step, simply upgrade `bedita/webtools` in `composer.json`
 * use https://github.com/bedita/app/blob/master/src/Application.php as reference for `Application.php` - a complete class review is probably needed
+* replace `src/Shell/ConsoleShell.php` with `src/Command/ConsoleCommand.php` from https://github.com/bedita/app/blob/master/src/Command/ConsoleCommand.php
 
 Next check this common scenarios
 
